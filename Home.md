@@ -4,6 +4,10 @@ Welcome to the kuda-12.2 wiki!
 
 #### The purpose of this library is to facilitate convenient usage of CUDA for Kotlin developers.
 
+# Version Management
+
+Following Semantic Versioning (major.minor.patch)
+
 # Branch Rule
 
 - master : merge develop branch. This branch will always have a 1:1 relationship with the kuda documentation(dokka).
