@@ -6,7 +6,7 @@ Welcome to the kuda-12.2 wiki!
 
 # Branch Rule
 
-- master : mrge develop branch. This branch will always have a 1:1 relationship with the kuda documentation(dokka).
+- master : merge develop branch. This branch will always have a 1:1 relationship with the kuda documentation(dokka).
 - develop : merge many githubid branches develop branch is the newest code
 - githubid : it is personal-common branch for kudakit organization members
 
