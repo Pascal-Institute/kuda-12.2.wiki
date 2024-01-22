@@ -91,3 +91,23 @@ JNIEXPORT jint JNICALL Java_kuda_kublas_Kublas_getPointerMode(JNIEnv* env, jobje
 	return static_cast<int>(cublasPointerMode);
 }
 ```
+
+## 2. Use Integer instead of Byte for Enum Class..
+
+example. Lets write kotlin enum class MemAllocationCompType
+```
+enum CUmemAllocationCompType : Specifies compression attribute for an allocation.
+
+Values
+- CU_MEM_ALLOCATION_COMP_NONE = 0x0
+- CU_MEM_ALLOCATION_COMP_GENERIC = 0x1
+```
+
+Use a Integer value
+```
+enum class MemAllocationCompType(val num : Int) {
+    NONE(0x0),
+    GENERIC(0x1)
+}
+
+```
