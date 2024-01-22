@@ -92,7 +92,7 @@ JNIEXPORT jint JNICALL Java_kuda_kublas_Kublas_getPointerMode(JNIEnv* env, jobje
 }
 ```
 
-## 2. Use Integer instead of Byte for Enum Class
+## 2. Use Integer instead of Byte for Kotlin Enum Class
 
 example. Lets write kotlin enum class for CUDA CUmemAllocationCompType enum
 ```
