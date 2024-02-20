@@ -15,8 +15,31 @@ Following Semantic Versioning (major.minor.patch)
 - githubid : it is personal-common branch for kudakit organization members
 
 # Common Coding Rule
+## 1. Please Add function folling format
+```
+/**
+* Function Description (cudaFunctionName)
+*
+* @param param Parameter Description
+*
+* @return Return Description
+*/
+external fun functionName(type : Type) : Type
+```
 
-## 1. Use Automatic Type Casting of JNI
+for example, 
+```
+/**
+* Sets the event for an event wait node in the given graphExec. (cuGraphExecEventWaitNodeSetEvent)
+*
+* @param hGraphExec The executable graph in which to set the specified node
+* @param hNode event wait node from the graph from which graphExec was instantiated
+* @param event Updated event to use
+*/
+external fun graphExecEventWaitNodeSetEvent(hGraphExec : Long, hNode : Long, event : Long) : Int
+```
+
+## 2. Use Automatic Type Casting of JNI
 
 for example 1, Here is code that needs cleaning up
 
@@ -92,7 +115,7 @@ JNIEXPORT jint JNICALL Java_kuda_kublas_Kublas_getPointerMode(JNIEnv* env, jobje
 }
 ```
 
-## 2. Use Integer instead of Byte for Kotlin Enum Class
+## 3. Use Integer instead of Byte for Kotlin Enum Class
 
 example. Lets write kotlin enum class for CUDA CUmemAllocationCompType enum
 ```
