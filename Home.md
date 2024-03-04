@@ -9,9 +9,7 @@ Welcome to the kuda-12.2 wiki!
 Following Semantic Versioning (major.minor.patch)
 
 # Branch Rule
-
-- master : merge develop branch. This branch will always have a 1:1 relationship with the kuda documentation(dokka).
-- develop : merge many githubid branches develop branch is the newest code
+- develop : merge many githubid branches develop branch is the newest code (for versioning branch)
 - githubid : it is personal-common branch for kudakit organization members
 
 # Common Coding Rule
